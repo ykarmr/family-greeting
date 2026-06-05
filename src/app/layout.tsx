@@ -1,34 +1,5 @@
 import type { Metadata } from "next";
-import { Klee_One, Yomogi, Zen_Maru_Gothic } from "next/font/google";
 import "./globals.css";
-
-const kleeOne = Klee_One({
-  variable: "--font-handwritten",
-  subsets: ["latin"],
-  weight: ["400", "600"],
-});
-
-const zenMaru = Zen_Maru_Gothic({
-  variable: "--font-rounded",
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-});
-
-import { Shippori_Mincho_B1 } from "next/font/google";
-
-const shippori = Shippori_Mincho_B1({
-  variable: "--font-mincho",
-  weight: ["400", "500", "600", "700", "800"],
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const yomogi = Yomogi({
-  variable: "--font-yomogi",
-  weight: ["400"],
-  subsets: ["latin"],
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "両家顔合わせのしおり",
@@ -50,9 +21,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ja">
-      <body
-        className={`${kleeOne.variable} ${zenMaru.variable} ${shippori.variable} ${yomogi.variable} antialiased`}
-      >
+      <head>
+        {/* ブラウザ側でGoogle Fontsを非同期ロード */}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Shippori+Mincho+B1:wght@400;500;600;700;800&family=Yomogi&family=Zen+Maru+Gothic:wght@400;500;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body className="antialiased">
         {children}
       </body>
     </html>
