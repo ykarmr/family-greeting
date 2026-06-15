@@ -8,7 +8,7 @@ export function InvitationGreeting() {
   return (
     <section
       ref={ref}
-      className="py-20 md:py-28 px-6 bg-[var(--color-beige-light)] text-center relative"
+      className="py-20 md:py-28 px-6 bg-[var(--color-cream)] text-center relative"
     >
       {/* 雑誌風装飾 */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[1px] h-12 bg-[var(--color-text-light)] opacity-30"></div>

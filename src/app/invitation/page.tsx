@@ -1,6 +1,8 @@
 import { InvitationCover } from "@/components/invitation/InvitationCover";
 import { InvitationGreeting } from "@/components/invitation/InvitationGreeting";
 import { InvitationGallery } from "@/components/invitation/InvitationGallery";
+import { InvitationCountdown } from "@/components/invitation/InvitationCountdown";
+import { InvitationMessage } from "@/components/invitation/InvitationMessage";
 import { InvitationFusen } from "@/components/invitation/InvitationFusen";
 import { InvitationEventInfo } from "@/components/invitation/InvitationEventInfo";
 import { InvitationRsvp } from "@/components/invitation/InvitationRsvp";
@@ -14,21 +16,27 @@ export default function InvitationPage() {
         {/* 1. 表紙 */}
         <InvitationCover />
 
-        {/* 2. 挨拶 */}
+        {/* 2. 招待状の挨拶文 */}
         <InvitationGreeting />
 
-        {/* 新郎新婦フォトギャラリー */}
+        {/* 3. 新郎新婦からの一言（写真付き・ふたりを紹介） */}
+        <InvitationMessage />
+
+        {/* 4. フォトギャラリー（写真で魅せる） */}
         <InvitationGallery />
 
-        {/* 3. 個別付箋 (クエリパラメータ role に応じて表示 - クライアント側で解決するためSuspenseでラップ) */}
+        {/* 5. カウントダウン（当日への期待感を高める） */}
+        <InvitationCountdown />
+
+        {/* 6. 個別付箋（クエリパラメータ role に応じて表示） */}
         <Suspense fallback={<div className="py-12 text-center text-xs opacity-50 font-mincho">Loading...</div>}>
           <InvitationFusen />
         </Suspense>
 
-        {/* 4. 開催概要 & アクセス */}
+        {/* 7. 開催概要 & アクセス */}
         <InvitationEventInfo />
 
-        {/* 5. RSVP（出欠フォーム） */}
+        {/* 8. RSVP（出欠フォーム） */}
         <InvitationRsvp />
       </main>
 

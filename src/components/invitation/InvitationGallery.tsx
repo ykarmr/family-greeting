@@ -15,7 +15,7 @@ export function InvitationGallery() {
   return (
     <section
       ref={ref}
-      className="py-16 md:py-24 px-4 md:px-6 bg-[var(--color-beige-light)] relative overflow-hidden"
+      className="py-16 md:py-24 px-4 md:px-6 bg-[var(--color-white)] relative overflow-hidden"
     >
       <div className="max-w-4xl mx-auto">
         <div className="section-header">
