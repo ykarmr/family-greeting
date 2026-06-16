@@ -6,19 +6,19 @@ import updateEnvPath from "@/utils/updateEnvPath";
 const messages = [
   {
     role: "新郎",
-    name: "直人",
+    name: "勇樹",
     icon: "🌿",
     image: updateEnvPath("/images/groom.jpg"),
-    alt: "新郎 直人",
-    text: "大切な皆さんに祝福していただける日を、心から楽しみにしています。どうぞよろしくお願いいたします。",
+    alt: "新郎 有村 勇樹",
+    text: "これからどうぞよろしくお願いいたします。",
   },
   {
     role: "新婦",
-    name: "結衣",
+    name: "紗弥香",
     icon: "🌸",
     image: updateEnvPath("/images/bride.jpg"),
-    alt: "新婦 結衣",
-    text: "こんなにも素晴らしい方々に見守っていただける幸せを感じています。当日、皆さんと笑顔でお会いできることが今から楽しみです。",
+    alt: "新婦 池上 紗弥香",
+    text: "温かい家庭を築いていきたいと思います。",
   },
 ];
 
@@ -28,15 +28,9 @@ export function InvitationMessage() {
   return (
     <section
       ref={ref}
-      className="py-20 md:py-28 px-6"
+      className="py-20 md:py-28 px-6 relative"
       style={{ background: "var(--color-beige-light)" }}
     >
-      {/* 上部の装飾ライン */}
-      <div
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-[1px] h-12 opacity-20"
-        style={{ background: "var(--color-text-light)" }}
-      />
-
       <div className="max-w-2xl mx-auto">
         {/* ヘッダー */}
         <div
@@ -86,7 +80,7 @@ export function InvitationMessage() {
                   <img
                     src={msg.image}
                     alt={msg.alt}
-                    className="w-full h-full object-cover object-top"
+                    className="w-full h-full object-cover object-center"
                   />
                 </div>
               </div>

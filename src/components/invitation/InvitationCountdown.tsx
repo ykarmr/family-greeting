@@ -65,7 +65,7 @@ function CountCard({
             color: "var(--color-text-dark)",
           }}
         >
-          {String(value).padStart(2, "0")}
+          {String(value).padStart(label === "Days" ? 3 : 2, "0")}
         </span>
       </div>
       <span

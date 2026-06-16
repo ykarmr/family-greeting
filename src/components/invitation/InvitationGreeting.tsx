@@ -65,13 +65,10 @@ export function InvitationGreeting() {
           </p>
           <div className="flex flex-col sm:flex-row justify-center items-center sm:items-baseline gap-3 sm:gap-6 mt-4">
             <div className="text-base sm:text-lg md:text-xl font-bold tracking-widest text-[var(--color-text-dark)]">
-              伊藤 直人
+              有村 勇樹
             </div>
-            <div className="text-base sm:text-lg md:text-xl font-bold tracking-widest text-[var(--color-text-dark)] flex items-center gap-1.5">
-              結衣{" "}
-              <span className="text-[10px] sm:text-xs text-[var(--color-text-light)] font-normal">
-                （旧姓 小林）
-              </span>
+            <div className="text-base sm:text-lg md:text-xl font-bold tracking-widest text-[var(--color-text-dark)]">
+              池上 紗弥香
             </div>
           </div>
         </div>

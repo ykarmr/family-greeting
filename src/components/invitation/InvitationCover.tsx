@@ -38,7 +38,7 @@ export function InvitationCover() {
             Invitation
           </span>
           <span className="text-xs sm:text-sm md:text-base font-bold font-serif tracking-widest text-[var(--color-text-dark)]">
-            Naoto & Yui
+            Yuki & Sayaka
           </span>
         </div>
       </div>
